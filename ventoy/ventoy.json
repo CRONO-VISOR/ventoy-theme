@@ -1,0 +1,199 @@
+{
+    "theme": {
+        "file": "/ventoy/themes/freedarwuin/theme.txt",
+        "gfxmode": "1920x1080",
+        "display_mode": "GUI",
+        "serial_param": "--unit=0 --speed=9600",
+        "ventoy_left": "5%",
+        "ventoy_top": "95%",
+        "ventoy_color": "#0000ff"
+    },
+    "menu_alias": [
+		{
+			"dir": "/OptiOs (Windows 11)",
+			"alias": "[OptiOs (Windows 11)]"
+		},
+		{
+			"dir": "/Windows 11 2024 l Versión 24H2",
+			"alias": "[Windows 11 2024 l Versión 24H2]"
+		},
+        {
+            "dir": "/MiniOS 11 Pro",
+            "alias": "[MiniOS 11 Pro]"
+        },
+		{
+            "dir": "/MiniOS 11 LTSC",
+            "alias": "[MiniOS 11 LTSC]"
+        },
+		{
+            "dir": "/MiniOS 10 Pro",
+            "alias": "[MiniOS 10 Pro]"
+        },
+		{
+            "dir": "/MiniOS 10 LTSC",
+            "alias": "[MiniOS 10 LTSC]"
+        },
+		{
+            "dir": "/MiniOS 10 LTSB",
+            "alias": "[MiniOS 10 LTSB]"
+        },{
+            "dir": "/MiniOS 8 Pro",
+            "alias": "[MiniOS 8 Pro]"
+        },{
+            "dir": "/MiniOS 7 Pro",
+            "alias": "[MiniOS 7 Pro]"
+        },{
+            "dir": "/TomexOs 11 (Windows 11)",
+            "alias": "[TomexOs 11 (Windows 11)]"
+        },
+		{
+            "dir": "/ShowOS (Windows 10)",
+            "alias": "[ShowOS (Windows 10)]"
+        },
+		{
+            "dir": "/OptiOs (Windows 10)",
+            "alias": "[OptiOs (Windows 10)]"
+        },
+		{
+            "dir": "/OptiOs (Windows 7)",
+            "alias": "[OptiOs (Windows 7)]"
+        },
+		{
+            "dir": "/KernelOS (Windows 11)",
+            "alias": "[KernelOS (Windows 11)]"
+        },
+		{
+            "dir": "/KernelOS (Windows 10)",
+            "alias": "[KernelOS (Windows 10)]"
+        },
+		{
+            "dir": "/ChotOS (Windows 10)",
+            "alias": "[ChotOS (Windows 10)]"
+        },
+		{
+            "dir": "/Windows LTCS (Windows 11 oficial)",
+            "alias": "[Windows LTCS (Windows 11 oficial)]"
+        },
+		{
+            "dir": "/Windows todo en 1",
+            "alias": "[Windows todo en 1]"
+        },
+		{
+            "dir": "/Windows XP",
+            "alias": "[Windows XP]"
+        },
+		{
+            "dir": "/Windwos Server 2008 R2",
+            "alias": "[Windwos Server 2008 R2]"
+        },
+		{
+            "dir": "/Hiren's.Boot",
+            "alias": "[Hiren's.Boot]"
+        },
+		{
+            "dir": "/Linux",
+            "alias": "Linux"
+        },
+		{
+            "image": "/Linux/Hiren's.BootCD.15.2.iso",
+            "alias": "Win10-64"
+        }
+	],
+    "control": [
+        { "VTOY_DEFAULT_MENU_MODE": "1" },
+        { "VTOY_FILT_DOT_UNDERSCORE_FILE": "1" },
+        { "VTOY_DEFAULT_SEARCH_ROOT": "/"},
+        { "VTOY_TIMEOUT": "10" } 
+    ],
+    "menu_class": [
+		{
+            "dir": "/OptiOs (Windows 11)",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/Windows 11 2024 l Versión 24H2",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/MiniOS 11 Pro",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/MiniOS 11 LTSC",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/MiniOS 10 Pro",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/MiniOS 10 LTSC",
+            "class": "044-microsoft"
+        },
+		{
+            "dir": "/MiniOS 10 LTSB",
+            "class": "044-microsoft"
+        },{
+            "dir": "/MiniOS 8 Pro",
+            "class": "044-microsoft"
+        },{
+            "dir": "/MiniOS 7 Pro",
+            "class": "044-microsoft"
+        },{
+            "dir": "/TomexOs 11 (Windows 11)",
+            "class": "windows"
+        },
+		{
+            "dir": "/ShowOS (Windows 10)",
+            "class": "windows"
+        },
+		{
+            "dir": "/OptiOs (Windows 10)",
+            "class": "windows"
+        },
+		{
+            "dir": "/OptiOs (Windows 7)",
+            "class": "windows"
+        },
+		{
+            "dir": "/KernelOS (Windows 11)",
+            "class": "windows"
+        },
+		{
+            "dir": "/KernelOS (Windows 10)",
+            "class": "[KernelOS (Windows 10)]"
+        },
+		{
+            "dir": "/ChotOS (Windows 10)",
+            "class": "windows"
+        },
+		{
+            "dir": "/Windows LTCS (Windows 11 oficial)",
+            "class": "windows"
+        },
+		{
+            "dir": "/Windows todo en 1",
+            "class": "windows"
+        },
+		{
+            "dir": "/Windows XP",
+            "class": "windows"
+        },
+		{
+            "dir": "/Windwos Server 2008 R2",
+            "class": "windows"
+        },
+		{
+            "dir": "/Hiren's.Boot",
+            "class": "suse"
+        },
+		{
+            "dir": "/Linux",
+            "class": "mint"
+        },
+	{
+	"key": "Windows10_x64",
+	"class": "windows"
+	}
+     ]
+}
