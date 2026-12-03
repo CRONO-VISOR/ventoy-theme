@@ -2,12 +2,12 @@
 
 # General settings
  title-text: "Ventoy - Menú de instalación"
- title-color: "#3ec6ae"
+ title-color: "#74d6cf"
  message-font: "DejaVu Sans Regular 14"
  message-color: "#ffffff"
  message-bg-color: "#31363b"
  desktop-image: "background.png"
- desktop-color: "#808080"
+ desktop-color: "#181c20"
  terminal-font: "DejaVu Sans Regular 14"
 
 # Boot menu
@@ -15,11 +15,11 @@
     left = 41%
     width = 50%
     top = 22%
-    height = 45%
+    height = 50%
     item_font = "DroidLogo Regular 17"
-    item_color = "#fb3048"
+    item_color = "#dbe9e8"
     selected_item_font = "DroidLogo Regular 17"
-    selected_item_color = "#74d6cf"
+    selected_item_color: "#74d6cf"
     icon_width = 16
     icon_height = 16
     item_height = 33
@@ -49,17 +49,17 @@
   text = "Servicios disponibles"
   top = 16%
   left = 16%
-  width = 50%
+  width = 24%
   align = "left"
-  color = "#e8e8e8"
+  color = "#74d6cf"
   font = "Unifont Regular 16"
 }
 
 + label {
   text = "Formateo"
-  top = 28%
+  top = 29%
   left = 16%
-  width = 38%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -67,9 +67,9 @@
 
 + label {
   text = "Respaldo"
-  top = 31%
+  top = 33%
   left = 16%
-  width = 38%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -77,9 +77,9 @@
 
 + label {
   text = "Revisión"
-  top = 34%
+  top = 37%
   left = 16%
-  width = 38%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -87,9 +87,9 @@
 
 + label {
   text = "Servicio a domicilio"
-  top = 37%
+  top = 41%
   left = 16%
-  width = 38%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -97,9 +97,9 @@
 
 + label {
   text = "Mantenimiento"
-  top = 40%
+  top = 45%
   left = 16%
-  width = 38%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -107,19 +107,19 @@
 
 + label {
   text = "Contacto"
-  top = 50%
-  left = 58%
-  width = 35%
+  top = 58%
+  left = 16%
+  width = 24%
   align = "left"
-  color = "#e8e8e8"
+  color = "#74d6cf"
   font = "Unifont Regular 16"
 }
 
 + label {
   text = "WhatsApp: Disponible en el repositorio"
-  top = 77%
-  left = 58%
-  width = 35%
+  top = 65%
+  left = 16%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
@@ -127,9 +127,9 @@
 
 + label {
   text = "Correo: Consultar antes de compartir"
-  top = 80%
-  left = 58%
-  width = 35%
+  top = 69%
+  left = 16%
+  width = 24%
   align = "left"
   color = "#e8e8e8"
   font = "Unifont Regular 11"
