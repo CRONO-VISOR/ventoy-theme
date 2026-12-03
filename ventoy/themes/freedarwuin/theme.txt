@@ -1,21 +1,21 @@
-# Copyright (C) 2020 L. Henrique Lopes - HENK
+# Theme Freedarwuin for Ventoy
 
-# general settings
- title-text: "V 1.0 | [2025] |"
+# General settings
+ title-text: "Ventoy - Menú de instalación"
  title-color: "#3ec6ae"
  message-font: "DejaVu Sans Regular 14"
- message-color: "#fd262e"
- message-bg-color: "#808080"
+ message-color: "#ffffff"
+ message-bg-color: "#31363b"
  desktop-image: "background.png"
  desktop-color: "#808080"
  terminal-font: "DejaVu Sans Regular 14"
- 
-# boot menu
+
+# Boot menu
 + boot_menu {
     left = 41%
     width = 50%
     top = 22%
-    height = 45%	
+    height = 45%
     item_font = "DroidLogo Regular 17"
     item_color = "#fb3048"
     selected_item_font = "DroidLogo Regular 17"
@@ -30,12 +30,12 @@
     selected_item_pixmap_style = "highlight_*.png"
 }
 
-# Show progress
+# Timeout progress bar
 + progress_bar {
   id = "__timeout__"
   left = 0%
   width = 100%
-  top = 99%
+  top = 97%
   height = 31
   show_text = false
   text = ""
@@ -44,120 +44,93 @@
   border_color = "#31363b"
   highlight_style = "progress_highlight_*.png"
 }
+
 + label {
-  text = "Creado por: Ing Darwuin Pedroza"
+  text = "Servicios disponibles"
   top = 16%
-  left = 12%
-  width = 80%
-  align = "center"
-  color = "#cccccc"
+  left = 16%
+  width = 50%
+  align = "left"
+  color = "#e8e8e8"
   font = "Unifont Regular 16"
 }
+
 + label {
-  text = "| WhatsApp: +584129056224"
-  top = 77%
-  left = 56%
-  width = 80%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "| Correo: darwuinjose@gmail.com"
-  top = 80%
-  left = 56%
-  width = 80%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "Precios Abril: [2025]"
-  top = 22%
-  left = 16%
-  width = 80%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "* Formateo:     15$"
+  text = "Formateo"
   top = 28%
   left = 16%
-  width = 80%
+  width = 38%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "* Respaldo:     5$"
+  text = "Respaldo"
   top = 31%
   left = 16%
-  width = 80%
+  width = 38%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "* Revisión:     5$"
+  text = "Revisión"
   top = 34%
   left = 16%
-  width = 80%
+  width = 38%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "* Domicilio:    5$"
+  text = "Servicio a domicilio"
   top = 37%
   left = 16%
-  width = 80%
+  width = 38%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "* Mantenimiento 10$"
+  text = "Mantenimiento"
   top = 40%
   left = 16%
-  width = 80%
+  width = 38%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "Datos de Pagomóvil:"
+  text = "Contacto"
   top = 50%
-  left = 16%
-  width = 80%
+  left = 58%
+  width = 35%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 16"
 }
+
 + label {
-  text = "* Cédula: V18840477"
-  top = 56%
-  left = 16%
-  width = 80%
+  text = "WhatsApp: Disponible en el repositorio"
+  top = 77%
+  left = 58%
+  width = 35%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
+
 + label {
-  text = "* Teléfono: 04129056224"
-  top = 59%
-  left = 16%
-  width = 80%
+  text = "Correo: Consultar antes de compartir"
+  top = 80%
+  left = 58%
+  width = 35%
   align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "* Banco: [0174] - BANPLUS"
-  top = 62%
-  left = 16%
-  width = 80%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
+  color = "#e8e8e8"
+  font = "Unifont Regular 11"
 }
