@@ -1,25 +1,25 @@
-# Theme Freedarwuin for Ventoy
+# Copyright (C) 2020 L. Henrique Lopes - HENK
 
-# General settings
- title-text: "Ventoy - Menú de instalación"
- title-color: "#74d6cf"
+# general settings
+ title-text: "V 1.0 | [2025] |"
+ title-color: "#3ec6ae"
  message-font: "DejaVu Sans Regular 14"
- message-color: "#ffffff"
- message-bg-color: "#31363b"
+ message-color: "#fd262e"
+ message-bg-color: "#808080"
  desktop-image: "background.png"
- desktop-color: "#181c20"
+ desktop-color: "#808080"
  terminal-font: "DejaVu Sans Regular 14"
-
-# Boot menu
+ 
+# boot menu
 + boot_menu {
     left = 41%
     width = 50%
     top = 22%
-    height = 50%
+    height = 45%	
     item_font = "DroidLogo Regular 17"
-    item_color = "#dbe9e8"
+    item_color = "#fb3048"
     selected_item_font = "DroidLogo Regular 17"
-    selected_item_color: "#74d6cf"
+    selected_item_color = "#74d6cf"
     icon_width = 16
     icon_height = 16
     item_height = 33
@@ -30,12 +30,12 @@
     selected_item_pixmap_style = "highlight_*.png"
 }
 
-# Timeout progress bar
+# Show progress
 + progress_bar {
   id = "__timeout__"
   left = 0%
   width = 100%
-  top = 97%
+  top = 99%
   height = 31
   show_text = false
   text = ""
@@ -44,93 +44,120 @@
   border_color = "#31363b"
   highlight_style = "progress_highlight_*.png"
 }
-
 + label {
-  text = "Servicios disponibles"
+  text = "Creado por: Ing Darwuin Pedroza"
   top = 16%
-  left = 16%
-  width = 24%
-  align = "left"
-  color = "#74d6cf"
+  left = 12%
+  width = 80%
+  align = "center"
+  color = "#cccccc"
   font = "Unifont Regular 16"
 }
-
 + label {
-  text = "Formateo"
-  top = 29%
-  left = 16%
-  width = 24%
+  text = "| WhatsApp: +584129056224"
+  top = 77%
+  left = 56%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Respaldo"
-  top = 33%
-  left = 16%
-  width = 24%
+  text = "| Correo: darwuinjose@gmail.com"
+  top = 80%
+  left = 56%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Revisión"
+  text = "Precios Abril: [2025]"
+  top = 22%
+  left = 16%
+  width = 80%
+  align = "left"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
+}
++ label {
+  text = "* Formateo:     15$"
+  top = 28%
+  left = 16%
+  width = 80%
+  align = "left"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
+}
++ label {
+  text = "* Respaldo:     5$"
+  top = 31%
+  left = 16%
+  width = 80%
+  align = "left"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
+}
++ label {
+  text = "* Revisión:     5$"
+  top = 34%
+  left = 16%
+  width = 80%
+  align = "left"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
+}
++ label {
+  text = "* Domicilio:    5$"
   top = 37%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Servicio a domicilio"
-  top = 41%
+  text = "* Mantenimiento 10$"
+  top = 40%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Mantenimiento"
-  top = 45%
+  text = "Datos de Pagomóvil:"
+  top = 50%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Contacto"
-  top = 58%
+  text = "* Cédula: V18840477"
+  top = 56%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#74d6cf"
-  font = "Unifont Regular 16"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "WhatsApp: Disponible en el repositorio"
-  top = 65%
+  text = "* Teléfono: 04129056224"
+  top = 59%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
-
 + label {
-  text = "Correo: Consultar antes de compartir"
-  top = 69%
+  text = "* Banco: [0174] - BANPLUS"
+  top = 62%
   left = 16%
-  width = 24%
+  width = 80%
   align = "left"
-  color = "#e8e8e8"
-  font = "Unifont Regular 11"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
 }
