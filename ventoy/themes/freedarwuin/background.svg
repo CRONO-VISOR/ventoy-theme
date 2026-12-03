@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="768" viewBox="0 0 1366 768">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101821"/>
+      <stop offset="0.58" stop-color="#18232d"/>
+      <stop offset="1" stop-color="#10171e"/>
+    </linearGradient>
+    <linearGradient id="leftPanel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101a22" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#17232b" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="menuPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b252e" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#11191f" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35c7b1" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#35c7b1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="26%" r="68%">
+      <stop offset="0" stop-color="#1b7a79" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#111820" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b8d5d3" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#78d9cf" fill-opacity=".18"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Dark, low-contrast technical backdrop; keep text supplied by theme.txt. -->
+  <rect width="1366" height="768" fill="url(#base)"/>
+  <rect width="1366" height="768" fill="url(#glow)"/>
+  <rect width="1366" height="768" fill="url(#grid)"/>
+
+  <!-- Subtle circuit traces behind the Ventoy area. -->
+  <g fill="none" stroke="#61cfc4" stroke-opacity=".12" stroke-width="2">
+    <path d="M590 0v92h104v49h112v-28h95v62h102v-42h106v88h101"/>
+    <path d="M1366 166h-69v85h-106v54h-87v-35h-87v116h-90"/>
+    <path d="M1366 454h-82v-55h-93v79h-92v-42h-84"/>
+    <path d="M782 768v-86h73v-49h119v32h111v-83h83"/>
+    <path d="M1038 0v39h-55v53h-75v37h-68"/>
+  </g>
+  <g fill="#43c9b8" fill-opacity=".25">
+    <circle cx="694" cy="92" r="4"/><circle cx="915" cy="113" r="4"/>
+    <circle cx="1105" cy="186" r="4"/><circle cx="1011" cy="398" r="4"/>
+    <circle cx="944" cy="633" r="4"/><circle cx="855" cy="682" r="4"/>
+  </g>
+
+  <!-- Services / Pagomóvil information column. Text is rendered by theme.txt. -->
+  <rect x="52" y="116" width="432" height="548" rx="18" fill="url(#leftPanel)" stroke="#3ec6ae" stroke-opacity=".42" stroke-width="2"/>
+  <rect x="52" y="116" width="5" height="548" rx="2.5" fill="#3ec6ae"/>
+  <rect x="72" y="136" width="392" height="5" rx="2.5" fill="url(#tealGlow)"/>
+  <path d="M79 425h378" stroke="#fb3048" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M79 434h176" stroke="#fb3048" stroke-opacity=".18" stroke-width="1"/>
+  <g fill="#fb3048" fill-opacity=".8">
+    <circle cx="438" cy="425" r="3"/><circle cx="257" cy="434" r="2"/>
+  </g>
+
+  <!-- Separate visual field for the Ventoy boot menu. -->
+  <rect x="535" y="116" width="779" height="548" rx="18" fill="url(#menuPanel)" stroke="#7adbd0" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="535" y="116" width="779" height="4" rx="2" fill="#3ec6ae" fill-opacity=".78"/>
+  <rect x="1278" y="132" width="20" height="516" fill="url(#dots)" opacity=".55"/>
+
+  <!-- Corner details and restrained red highlights. -->
+  <path d="M74 174v-26h26M1292 174v-26h-26M74 606v26h26M1292 606v26h-26" fill="none" stroke="#fb3048" stroke-opacity=".64" stroke-width="2"/>
+  <circle cx="84" cy="91" r="3" fill="#fb3048"/>
+  <path d="M96 91h88" stroke="#fb3048" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M1194 691h74" stroke="#3ec6ae" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="1278" cy="691" r="3" fill="#3ec6ae"/>
+</svg>
