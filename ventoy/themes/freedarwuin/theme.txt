@@ -12,10 +12,10 @@
  
 # boot menu
 + boot_menu {
-    left = 41%
-    width = 50%
-    top = 22%
-    height = 45%
+    left = 40%
+    width = 54%
+    top = 20%
+    height = 48%
     item_font = "DroidLogo Regular 17"
     item_color = "#fb3048"
     selected_item_font = "DroidLogo Regular 17"
@@ -44,120 +44,137 @@
   border_color = "#18232d"
   highlight_style = "progress_highlight_*.png"
 }
+
+# Autor
 + label {
-  text = "Creado por: Ing Darwuin Pedroza"
+  text = "Creado por: Ing. Darwuin Pedroza"
   top = 16%
-  left = 6%
+  left = 5%
   width = 31%
   align = "center"
   color = "#74d6cf"
-  font = "Unifont Regular 16"
+  font = "Unifont Regular 12"
 }
+
+# Precios
 + label {
-  text = "| WhatsApp: +584129056224"
-  top = 77%
-  left = 8%
-  width = 31%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "| Correo: darwuinjose@gmail.com"
-  top = 80%
-  left = 8%
-  width = 31%
-  align = "left"
-  color = "#cccccc"
-  font = "Unifont Regular 9"
-}
-+ label {
-  text = "Precios Abril: [2025]"
+  text = "PRECIOS — ABRIL 2025"
   top = 22%
-  left = 8%
-  width = 30%
+  left = 7%
+  width = 29%
   align = "left"
   color = "#74d6cf"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Formateo:     15$"
-  top = 28%
+  text = "* Formateo:       15$"
+  top = 27%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Respaldo:     5$"
-  top = 31%
+  text = "* Respaldo:        5$"
+  top = 30%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Revisión:     5$"
-  top = 34%
+  text = "* Revisión:         5$"
+  top = 33%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Domicilio:    5$"
-  top = 37%
+  text = "* Domicilio:        5$"
+  top = 36%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Mantenimiento 10$"
-  top = 40%
+  text = "* Mantenimiento: 10$"
+  top = 39%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
+
+# Pagomóvil
 + label {
-  text = "Datos de Pagomóvil:"
-  top = 50%
-  left = 8%
-  width = 30%
+  text = "DATOS DE PAGOMÓVIL"
+  top = 48%
+  left = 7%
+  width = 29%
   align = "left"
   color = "#74d6cf"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
   text = "* Cédula: V18840477"
-  top = 56%
+  top = 53%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
-  text = "* Teléfono: 04129056224"
-  top = 59%
+  text = "* Teléfono: 0412-9056224"
+  top = 56%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
-  font = "Unifont Regular 9"
+  font = "Unifont Regular 10"
 }
 + label {
   text = "* Banco: [0174] - BANPLUS"
-  top = 62%
+  top = 59%
   left = 8%
-  width = 30%
+  width = 28%
   align = "left"
   color = "#eeeeee"
+  font = "Unifont Regular 10"
+}
+
+# Contacto
++ label {
+  text = "CONTACTO"
+  top = 70%
+  left = 7%
+  width = 29%
+  align = "left"
+  color = "#74d6cf"
+  font = "Unifont Regular 10"
+}
++ label {
+  text = "WhatsApp: +58 412 9056224"
+  top = 75%
+  left = 8%
+  width = 28%
+  align = "left"
+  color = "#cccccc"
+  font = "Unifont Regular 9"
+}
++ label {
+  text = "Correo: darwuinjose@gmail.com"
+  top = 78%
+  left = 8%
+  width = 28%
+  align = "left"
+  color = "#cccccc"
   font = "Unifont Regular 9"
 }
