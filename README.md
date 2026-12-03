@@ -1,6 +1,6 @@
 # Ventoy Theme — Freedarwuin
 
-Tema visual personalizado para [Ventoy](https://www.ventoy.net/) con pantalla de arranque en español, fondo propio, iconos de sistemas operativos y configuración de menú compatible con resoluciones 1920×1080.
+Tema visual personalizado para [Ventoy](https://www.ventoy.net/) con pantalla de arranque en español, fondo propio, iconos de sistemas operativos y configuración de menú compatible con resoluciones gráficas modernas.
 
 ![Vista previa del tema](ventoy/themes/freedarwuin/preview.png)
 
@@ -66,6 +66,18 @@ El archivo [`ventoy/ventoy.json`](ventoy/ventoy.json) define:
 - Iconos predeterminados según el sistema o categoría.
 
 El archivo [`theme.txt`](ventoy/themes/freedarwuin/theme.txt) controla la posición del menú, los colores, las fuentes, el fondo, la barra de progreso y las etiquetas visibles.
+
+## Herramienta para pruebas
+
+Para comprobar una imagen ISO antes de usarla desde una unidad USB puedes utilizar MobaLiveCD (`MobaLiveCD_v2.1.exe`). Es una herramienta para ejecutar y probar imágenes Live CD o Live USB mediante emulación, sin necesidad de grabarlas físicamente en cada prueba.
+
+MobaLiveCD puede servir para:
+
+- Comprobar que una distribución o sistema Live inicia correctamente.
+- Realizar pruebas rápidas en entornos virtuales de Windows.
+- Detectar errores básicos antes de copiar la ISO a una unidad USB con Ventoy.
+
+> `MobaLiveCD_v2.1.exe` no está incluido en este repositorio. Debes obtenerlo por separado y verificar su procedencia y compatibilidad antes de ejecutarlo.
 
 ## Personalización
 
